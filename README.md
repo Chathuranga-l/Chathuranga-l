@@ -58,7 +58,7 @@ Talking about Personal Stuff :-
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0000,25:5C0000,60:C00020,100:FF3030&height=220&section=header"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0000,25:5C0000,60:C00020,100:FF3030&height=220&section=header&reversal=true"
     width="100%"
   />
 </p>
