@@ -41,20 +41,19 @@ Talking about Personal Stuff :-
 ### 👨‍💻 Programming languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb,mysql,php,java,typescript,python,electron" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,php,python,mysql,mongodb" />
 </p>
  🧰 Frameworks and libraries
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,bootstrap,expressjs,react" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,bootstrap,tailwind,arduino,electron" />
 </p>
 
 💻 Software and tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,postman,vscode,photoshop,illustrator,blender,figma,aws" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,photoshop,illustrator,blender,aws,docker" />
 </p>
-
 
 <p align="center">
   <img
